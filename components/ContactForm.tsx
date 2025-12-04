@@ -96,7 +96,7 @@ export default function ContactForm() {
           Get In Touch
         </h1>
         <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-          Have a question or want to work together? Drop us a message and we'll get back to you as soon as possible.
+          Have a question or want to work together? Drop us a message and we&apos;ll get back to you as soon as possible.
         </p>
       </motion.div>
 
